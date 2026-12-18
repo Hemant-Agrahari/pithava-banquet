@@ -3,30 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#fff0f4" />
+  <meta name="theme-color" content="#000000" />
   <meta name="description" content="A little bouquet made especially for you." />
   <title>A Bouquet for Pithava ❤️</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="container">
-    <div class="flower-icon" aria-hidden="true">🌸</div>
-    <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
-    <h1>Hi Pithava</h1>
-    <p class="subtitle">This is for you! ❤️</p>
-
-    <div class="video-wrapper">
-      <video id="bouquetVideo" controls autoplay muted playsinline preload="metadata">
-        <source src="lily_bouquet.mp4" type="video/mp4" />
-        Your browser does not support video playback.
-      </video>
-    </div>
-
-    <p class="footer-message">Made with love, just for you. <span>❤️</span></p>
-  </main>
+  <video id="bouquetVideo" autoplay loop muted playsinline disablePictureInPicture preload="auto">
+    <source src="lily_bouquet.mp4" type="video/mp4" />
+    Your browser does not support video playback.
+  </video>
   <script src="script.js"></script>
 </body>
 </html>
